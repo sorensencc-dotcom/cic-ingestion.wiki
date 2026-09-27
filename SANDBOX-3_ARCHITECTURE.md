@@ -1,3 +1,11 @@
+<!--
+title: "Sandbox-3 Architecture"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
+-->
+
 # Sandbox-3 Architecture
 
 ## System Design

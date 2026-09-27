@@ -1,3 +1,11 @@
+<!--
+title: "Phase 2: SPL/RL Architecture"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
+-->
+
 # Phase 2: SPL/RL Architecture
 
 ## System Design

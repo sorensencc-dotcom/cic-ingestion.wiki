@@ -6,6 +6,9 @@ sourceRepository: cic-ingestion
 sourceFile: src/core/maal/canary/CanaryGateOrchestrator.ts
 sha256: fa51a508c8dbdcbe54daaf2f1f010bab20b2ade5a7dd47f8c3c393a08ddc3dd2
 lastCommit: 2026-07-14T23:46:20-04:00
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
 ---
 
 # CanaryGateOrchestrator.ts

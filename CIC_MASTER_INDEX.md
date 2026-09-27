@@ -1,3 +1,11 @@
+<!--
+title: "CIC Master Index"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
+-->
+
 # CIC Master Index
 
 The CIC system is composed of four major layers:

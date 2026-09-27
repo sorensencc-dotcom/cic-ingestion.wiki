@@ -6,6 +6,9 @@ sourceRepository: cic-ingestion
 sourceFile: src/autonomy/HealingPrimitives.ts
 sha256: 6faa9bf7edeb9164a60999b5c43d4cdf086e9984fd0f72ab67d5f79c1d93a7b5
 lastCommit: 2026-07-14T23:46:33-04:00
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
 ---
 
 # HealingPrimitives.ts

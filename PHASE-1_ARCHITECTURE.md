@@ -1,3 +1,11 @@
+<!--
+title: "Phase 1: MAAL Architecture"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
+-->
+
 # Phase 1: MAAL Architecture
 
 ## System Design

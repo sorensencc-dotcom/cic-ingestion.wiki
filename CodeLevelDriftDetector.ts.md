@@ -6,6 +6,9 @@ sourceRepository: cic-ingestion
 sourceFile: src/drift/CodeLevelDriftDetector.ts
 sha256: 1089f0039034043fbf61a9636fb286bb2a1da2a5044072afeeb08a99e3153634
 lastCommit: 2026-07-14T23:46:35-04:00
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
 ---
 
 # CodeLevelDriftDetector.ts

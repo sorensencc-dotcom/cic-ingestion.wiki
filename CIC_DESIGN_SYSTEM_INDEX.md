@@ -1,3 +1,11 @@
+<!--
+title: "CIC Design System Index"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
+-->
+
 # CIC Design System Index
 
 **Version:** 1.0.0  

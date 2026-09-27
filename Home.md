@@ -1,3 +1,11 @@
+<!--
+title: "CIC-Ingestion Engineering & Architecture Wiki"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
+-->
+
 # CIC-Ingestion Engineering & Architecture Wiki
 
 Welcome to the canonical engineering and operational documentation for **CIC-Ingestion**.

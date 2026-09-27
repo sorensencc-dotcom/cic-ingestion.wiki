@@ -6,6 +6,9 @@ sourceRepository: cic-ingestion
 sourceFile: src/adapters/familysearch/FamilySearchAdapter.ts
 sha256: ac58bc489dc1dab2d74d34eef008dd6e8dd733adbe9204e86d7f225c29ab56b8
 lastCommit: 2026-07-14T23:46:20-04:00
+owner: chris
+last-reviewed: 2026-09-27
+brand: cic
 ---
 
 # FamilySearchAdapter.ts
